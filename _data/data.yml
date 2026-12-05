@@ -204,7 +204,12 @@ awards:
       id: award-best-paper-2026
       paper_id: paper-underwater-survey
       time: 2026
-      commendation: "Also received a commendation from the Commander, ROK Navy Logistics Command, for the paper’s contribution to the ROK Navy."
+      organization: Naval Ship Technology Journal
+      paper_title: A Survey of Underwater Backscatter Networks and Their Naval Applications
+
+    - title: Commendation from the Commander, ROK Navy Logistics Command
+      time: 2026
+      commendation: For contributions to the ROK Navy through research on underwater backscatter networks.
 
     - title: BK21 Scholarship
       time: 2024–2025
