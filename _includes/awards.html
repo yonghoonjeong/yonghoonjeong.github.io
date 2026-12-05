@@ -22,7 +22,7 @@
         <div class="time">{{ award.time }}</div>
       </div>
 
-      {% if award.commendation %}<div class="award-commendation">{{ award.commendation }}</div>{% endif %}
+      {% if award.commendation %}<div class="company">{{ award.commendation }}</div>{% endif %}
       {% if award.organization or award.paper_title %}<div class="company">{{ award.organization }}{% if award.paper_title %}{% if award.organization %}<br>{% endif %}Title: {{ award.paper_title }}{% endif %}</div>{% endif %}
 
     </div>
