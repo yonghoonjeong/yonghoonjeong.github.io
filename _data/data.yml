@@ -173,6 +173,11 @@ publications:
   technical:
     title: Technical Articles
     papers:
+      - title: "<b>RF and Underwater Acoustic Backscatter Networks: Advances and Prospects for Defense Applications</b>"
+        id: paper-defense-backscatter
+        authors: "<strong>Yonghoon Jeong</strong>"
+        conference: "<span class='publication-status publication-status--to-appear'>To appear</span> <em><b>합참지</b></em>, vol. 110, Jan. 2027."
+
       - title: "<b>A Survey of Underwater Backscatter Networks and Their Naval Applications</b>"
         id: paper-underwater-survey
         authors: "<strong>Yonghoon Jeong</strong>"
