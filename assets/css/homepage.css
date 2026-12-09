@@ -383,7 +383,7 @@
     --publication-published:#f4c76b;
     --publication-to-appear:#c9b0f0;
     --publication-review:#c1efd2;
-    --publication-award:#ff9696;
+    --publication-award:#eda3a3;
     background:#1b252f;
     box-shadow:0 12px 40px #0003;
   }
@@ -514,7 +514,7 @@
   .wrapper .publications-section .publication-status--to-appear { background:#342a48; color:var(--publication-to-appear); }
   .wrapper .publications-section .publication-conference:has(.publication-status--to-appear) em { color:var(--publication-to-appear); }
   .wrapper .publications-section a.publication-award {
-    --navigation-accent:#d5dfe7;
+    --navigation-accent:var(--publication-award);
     text-decoration-line:underline;
     text-decoration-color:currentColor;
     text-decoration-thickness:1px;
@@ -542,7 +542,7 @@
     margin:2px 0 4px;
   }
   .wrapper .publications-section .publication-award-note {
-    color:inherit;
+    color:var(--publication-award);
     font-weight:inherit;
     white-space:nowrap;
   }
